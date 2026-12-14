@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Affin Connect — Web Admin Control System</title>
+    <meta name="description" content="Affin Connect Web Admin Control System — Centralized governance console for Hawassa merchants, Flutter mobile clients, verifications, orders, and live mediation." />
+    <meta property="og:title" content="Affin Connect — Web Admin Control System" />
+    <meta property="og:description" content="Centralized web governance console controlling the Affin Connect marketplace and Flutter mobile apps." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:image" content="/assets/aistudio/image_703e5fa8.png" />
+    <meta name="twitter:image" content="/assets/aistudio/image_703e5fa8.png" />
+    <link rel="icon" type="image/png" href="/assets/aistudio/image_703e5fa8.png" />
+    <link rel="apple-touch-icon" href="/assets/aistudio/image_703e5fa8.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('hg_theme_v1');
+          var saved = raw ? JSON.parse(raw) : 'dark';
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var resolved = saved === 'light' ? 'light' : saved === 'system' ? (prefersDark ? 'dark' : 'light') : 'dark';
+          if (resolved === 'light') {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.style.colorScheme = 'light';
+          } else {
+            document.documentElement.classList.add('dark');
+            document.documentElement.style.colorScheme = 'dark';
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+          document.documentElement.style.colorScheme = 'dark';
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F3F6F4] dark:bg-[#031719] text-[#0E2421] dark:text-[#F5FAFA] antialiased selection:bg-[#0F4C44] selection:text-[#FCFDFC] dark:selection:bg-[#00D68F] dark:selection:text-[#031719]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
